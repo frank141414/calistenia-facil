@@ -1,0 +1,25 @@
+CALISTENIA PRO — COMO GERAR O APK SEM INSTALAR ANDROID STUDIO
+
+Você pode compilar o APK gratuitamente na nuvem usando GitHub Actions.
+
+1) Crie uma conta em https://github.com (se ainda não tiver).
+2) No GitHub, clique em + > New repository.
+3) Nome: calistenia-pro. Marque Public ou Private e crie o repositório.
+4) Abra o repositório, clique em Add file > Upload files.
+5) Extraia este ZIP no computador e envie TODO o conteúdo da pasta (incluindo a pasta oculta .github).
+   Dica: se a pasta .github não aparecer no Windows, ative Exibir > Itens ocultos.
+6) Clique em Commit changes.
+7) Abra a aba Actions do repositório.
+8) Se aparecer uma confirmação para habilitar workflows, confirme.
+9) Abra “Build Calistenia Pro APK” e aguarde ficar verde (pode levar alguns minutos).
+10) Abra a execução concluída. Na seção Artifacts, baixe “calistenia-pro-apk”.
+11) Extraia o ZIP baixado. Dentro estará app-debug.apk.
+12) Envie o APK ao celular e toque nele para instalar. Se o Android perguntar, permita instalar apps desta fonte.
+
+IDENTIDADE DO APP:
+Nome: Calistenia Pro
+Pacote: br.com.calisteniapro.app
+
+OBSERVAÇÃO:
+Este é um APK de teste/debug. Não é publicado na Play Store.
+A primeira instalação pode exigir autorização do Android para instalar apps externos.
